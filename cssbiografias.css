@@ -1,0 +1,67 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    background: #fde9f1;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.top-header {
+    background: linear-gradient(135deg, #f5a3c7, #ec5a8f);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.container {
+    width: min(1000px, 95%);
+    margin: auto;
+    padding: 40px 0;
+}
+
+.bio-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.bio-section img {
+    width: 100%;
+    max-width: 350px;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 12px;
+}
+
+.bio-section h2 {
+    text-align: center;
+    color: #e05b91;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.bio-section p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.btn-regresar {
+    display: inline-block;
+    margin: 20px;
+    padding: 12px 20px;
+    background-color: #e05b91;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.footer {
+    background: #ec5a8f;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}

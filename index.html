@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Física Quantum Magazine - Revista de Divulgación Científica</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+
+
+    <div class="main-content" id="main-content">
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="#introduccion">Introducción</a>
+                <a href="#articulos">Artículos</a>
+            </div>
+
+            <div class="logo-central">
+                <div class="logo-circle">
+                    <div class="logo-text">
+                        <div class="logo-small">FÍSICA</div>
+                        <div class="logo-big">Cuantica</div>
+                        <div class="logo-small">--</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-right">
+                <a href="#nobel">Nobel</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </nav>
+
+        
+        <section class="hero-slider">
+            <div class="slider-container">
+                <img src="sno.jpg" alt="Slider 1" class="slider-image active" id="slide1">
+                <img src="sss.jpg" alt="Slider 2" class="slider-image" id="slide2">
+                
+                <div class="slider-overlay"></div>
+                
+                <div class="slider-content">
+                    <h1 class="slider-title" id="sliderTitle">Descubre los Secretos</h1>
+                    <h2 class="slider-subtitle" id="sliderSubtitle">Del Universo Físico</h2>
+                    
+                    <div class="slider-dots">
+                        <span class="dot active" onclick="goToSlide(0)"></span>
+                        <span class="dot" onclick="goToSlide(1)"></span>
+                    </div>
+                </div>
+
+                <button class="slider-arrow left" onclick="prevSlide()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6"/>
+                    </svg>
+                </button>
+                <button class="slider-arrow right" onclick="nextSlide()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+
+        <section class="made-for-you" id="introduccion">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">HECHO PARA TI</h2>
+                   
+                </div>
+
+                <div class="two-columns">
+                    <div class="column">
+                        <p>Bienvenido a nuestra revista de divulgación científica donde exploramos los fascinantes 
+                        fenómenos de la física moderna. Desde las Leyes de Newton hasta la física cuántica, 
+                        descubre cómo la energía da forma a nuestro universo y los procesos de la vida diaria.</p>
+                    </div>
+                    <div class="column">
+                        <p>Esta publicación mensual ha sido creada por estudiantes del CBTIS 142 con el objetivo 
+                        de acercar la ciencia a todos. Incluye artículos científicos, biografías de grandes 
+                        científicos, información sobre los Premios Nobel 2025 y mucho más.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="three-circles" id="articulos">
+            <div class="container">
+                <div class="circles-grid">
+                    <div class="circle-item">
+                        <div class="circle-icon">
+                            <svg width="96" height="96" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5zm0 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"/>
+                            </svg>
+                        </div>
+                        <h3>Artículos</h3>
+                        <p>Divulgación científica de calidad</p>
+                        <a href="articulo.html" target="_blank" class="btn-explore">Explorar</a>
+                    </div>
+
+                    <div class="circle-item">
+                        <div class="circle-icon">
+                            <svg width="96" height="96" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20 6h-2.18c.11-.31.18-.65.18-1a2.996 2.996 0 0 0-5.5-1.65l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/>
+                            </svg>
+                        </div>
+                        <h3>Premio Nobel</h3>
+                        <p>Ganadores 2025 en Física</p>
+                        <a href="nobel.html" target="_blank" class="btn-explore">Ver más</a>
+                    </div>
+
+                    <div class="circle-item">
+                        <div class="circle-icon">
+                            <svg width="96" height="96" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3></h3>
+                        <p>SABIAS QUE</p>
+                        <a href="sabiasque.html" target="_blank" class="btn-explore">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+    
+        
+        <section class="three-circles" id="articulos">
+            <div class="container">
+                <div class="circles-grid">
+                    <div class="circle-item">
+                        <div class="circle-icon">
+                            <!-- ICONO NUEVO BIOGRAFÍAS -->
+                            <svg width="96" height="96" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-3.31 0-6 2.01-6 4.5V20h12v-1.5c0-2.49-2.69-4.5-6-4.5zM19 3h-5v2h5v14h2V5c0-1.1-.9-2-2-2z"/>
+                            </svg>
+                        </div>
+                        <h3>Biografías</h3>
+                        <p>Biografías de físicos</p>
+                        <a href="biografias.html" target="_blank" class="btn-explore">Ver más</a>
+                    </div>
+
+
+                    <div class="circle-item">
+                        <div class="circle-icon">
+                            <!-- ICONO NUEVO DE VIDEOJUEGO -->
+                            <svg width="96" height="96" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M6 8c-2.21 0-4 1.79-4 4v3c0 1.1.9 2 2 2h1l2-2h6l2 2h1c1.1 0 2-.9 2-2v-3c0-2.21-1.79-4-4-4H6zm3 3h2v2H9v2H7v-2H5v-2h2V9h2v2zm6.5 0a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"/>
+                            </svg>
+                        </div>
+                        <h3>Juego</h3>
+                        <p>Juego de fisica</p>
+                        <a href="juego.html" target="_blank" class="btn-explore">Ver más</a>
+                    </div>
+
+
+                    <div class="circle-item">
+                        <div class="circle-icon">
+                            <!-- ICONO NUEVO ENTREVISTA -->
+                            <svg width="96" height="96" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5-3c0 3.07-2.13 5.64-5 5.97V20h3v2H9v-2h3v-3.03C9.13 16.64 7 14.07 7 11h2c0 2.21 1.79 4 4 4s4-1.79 4-4h2z"/>
+                            </svg>
+                        </div>
+                        <h3>Entrevista</h3>
+                        <p>Entrevista especial</p>
+                        <a href="entrevista.html" target="_blank" class="btn-explore">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+        <section class="our-team">
+            <div class="container">
+                <h2 class="team-title">Nuestro Equipo</h2>
+
+                <div class="team-grid">
+                    <div class="team-member">
+                        <h3>Moreno Xalamihua Aura Luz</h3>
+                        <p class="member-role"> </p>
+                    </div>
+
+                    <div class="team-member">
+                        <h3>Hilario Flores Karen </h3>
+                        <p class="member-role"></p>
+                    </div>
+
+                    <div class="team-member">
+                        <h3>Nava Flores Hector Alejandro</h3>
+                        <p class="member-role"> </p>
+                    </div>
+
+                    <div class="team-member">
+                        <h3>Trujillo Vasquez Axel Ruben </h3>
+                        <p class="member-role"></p>
+                    </div>
+
+                   
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer" id="contacto">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4>CBTIS 142</h4>
+                        <p>Centro de Bachillerato Tecnológico Industrial y de Servicios N° 142</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Docente</h4>
+                        <p>Mtra. Liliana Quintana Zaragoza</p>
+                        <p>Física</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Publicación</h4>
+                        <p>Frecuencia: Mensual</p>
+                        <p>Año: 2025</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contacto</h4>
+                        <p>Grupo: 5"B"
+                        <p>Especialidad: PROGRAMACION </p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2025 Física Quantum Magazine - La Energía en los Procesos de la Vida Diaria</p>
+                </div>
+            </div>
+        </footer>
+
+
+        <button class="scroll-top" id="scrollTopBtn" onclick="scrollToTop()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+            </svg>
+        </button>
+    </div>
+
+    <script>
+  
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slider-image');
+        const dots = document.querySelectorAll('.dot');
+        const titles = ['Descubre los Secretos', 'Explora el Universo'];
+        const subtitles = ['Del Universo Físico', 'Quantum'];
+
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            currentSlide = (n + slides.length) % slides.length;
+            
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+            
+            document.getElementById('sliderTitle').textContent = titles[currentSlide];
+            document.getElementById('sliderSubtitle').textContent = subtitles[currentSlide];
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+
+        function goToSlide(n) {
+            showSlide(n);
+        }
+
+
+        setInterval(nextSlide, 5000);
+
+  
+        window.addEventListener('scroll', function() {
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        function hideWelcome() {
+            const welcomeScreen = document.getElementById('welcomeScreen');
+            welcomeScreen.classList.add('hidden');
+            
+            
+            setTimeout(() => {
+                document.getElementById('main-content').scrollIntoView({ behavior: 'smooth' });
+            }, 500);
+        }
+    </script>
+</body>
+</html>
